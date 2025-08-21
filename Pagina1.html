@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width">
+  <link href="style.css" rel="stylesheet" type="text/css" />
+  <title>Hoja de vida</title> 
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background-color: #E0E7FF;
+      display: table;
+      width: 100%; 
+    }
+    header {
+
+      margin: 0;
+      padding: 20px;
+      text-align: center;
+      background-color: #B5C5FF;
+    }
+
+    nav {
+      background-color: #1E3A8A;
+      padding: 10px;
+      text-align: center;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    nav .nav-links {
+      display: flex;
+      align-items: center;
+    }
+
+    nav .nav-name {
+      color: #fff;
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 18px;
+      font-weight: bold;
+    }
+
+    nav a{
+      color: #fff;
+      margin: 15px;
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 16px;
+    }
+
+    nav a:hover{
+      color: ghostwhite;
+      padding: 8px 12px;
+      border-radius: 15px;
+      background-color: rgba(255, 255, 255, 0.1);
+    }
+    section {
+      background-color: #E0E7FF;
+      margin-left: 290px;
+      width: calc(100% - 290px);
+      padding: 20px;
+      min-height: 100%;
+    }
+
+    aside {
+      position: fixed;
+      top: 60px;
+      left: 20px;
+      width: 250px;
+      max-height: calc(100vh - 80px);
+      overflow-y: auto;
+      background-color: #4F46E5;
+      border-radius: 20px;
+      border: 3px solid #fff;  
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3); 
+      padding: 20px;
+      z-index: 100;
+      
+  }
+    footer {
+      clear: both;
+      background-color: #111827;
+      text-align: center;
+      padding: 10px;
+      position: relative;
+      width: 100%;
+      height: 100px;
+    }
+    article {
+      margin-bottom: 20px;
+    }
+    h1, h2, h3 {
+    color: #1E3A8A; 
+       font-family: 'Montserrat', sans-serif;
+    font-size: 24px;
+      text-align: center;
+    }
+    a {
+      
+      font-size: 20px;
+      font-weight: bold;
+      font-family: 'Times New Roman', Times, serif;
+    }
+    #perfil {
+       border-radius: 50%;
+        width: 150px;
+        height: 150px;
+        border: 5px solid #FFFFFF;
+        position-area: center;
+
+    }
+    p {
+      color: #111827;
+      font-family: 'Poppins', sans-serif;
+      line-height: 1.6;
+      font-size: 18px;
+      margin: 0;
+      text-align: left;
+    }
+    a:hover {
+      color: yellow;
+      padding: 2px;
+    }
+    
+    #video {
+      background-color: #D6D4D4;
+      float: left;
+      text-align: center;
+      width: 100%;
+      background-image: url('posible-fondo.jpg');
+        background-size: cover; 
+         background-position: center;
+         background-repeat: no-repeat;
+      border-radius: 100px;
+      padding: 10px 10px;
+      margin: 5px;
+      border: 3px solid #fff;   
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.4); 
+      padding: 20px;
+    }
+
+    .parrafo1 {
+      border-radius: 20px;
+     background-color: lightpink;
+      border: 5px solid #black;
+      border: 3px solid #fff;  
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.4); 
+      padding: 20px;
+    }
+    .parrafo2 {
+      border-radius: 20px;
+     background-color: white;
+      border: 5px solid #black;
+      border: 3px solid #fff;  
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.4); 
+      padding: 20px;
+    }
+    .parrafo3 {
+      border-radius: 20px;
+     background-color: #6366F1;
+      border: 5px solid #black;
+      border: 3px solid #fff;  
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.4); 
+      padding: 20px;
+    }
+    .parrafo4
+    {
+      border-radius: 20px;
+     background-color: #E2E8F0;
+      border: 5px solid #black;
+      border: 3px solid #fff;  
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.4); 
+      padding: 20px;
+    }
+    .parrafo5 {
+      border-radius: 20px;
+     background-color: #334155;
+      border: 5px solid #black;
+      border: 3px solid #fff;  
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.4); 
+      padding: 20px;
+    }
+    .parrafo6 {
+      border-radius: 20px;
+     background-color: #C7D2FE;
+      border: 5px solid #black;
+      border: 3px solid #fff;  
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.4); 
+      padding: 20px;
+    }
+    
+    #scrollToTopBtn {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      width: 50px;
+      height: 50px;
+      background-color: #1E3A8A;
+      color: white;
+      border: none;
+      border-radius: 50%;
+      cursor: pointer;
+      font-size: 18px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+      z-index: 1000;
+      display: none;
+    }
+
+    #scrollToTopBtn:hover {
+      background-color: #3B82F6;
+    }
+
+    #scrollToTopBtn.show {
+      display: block;
+    }
+    
+  </style>
+
+</head>
+
+<body>
+  <nav>
+    <div class="nav-links">
+      <a href="index.html">INICIO</a>
+      <a href="Pagina1.html">SOBRE MI</a>
+      <a href="contacto.html">CONTÀCTAME</a>
+    </div>
+    <div class="nav-name">Felipe Balanta</div>
+   </nav>
+  <header>
+
+
+    <h1 style="font-size: 40px"><strong>Felipe Jose Balanta Carmona</strong></h1>
+    <h5><em>HOJA DE VIDA</em></h5>
+    <img id="perfil" src="gato.jpeg" alt="Foto de perfil"  >
+  </header>
+
+  <section style="text-align: center;">
+    <div class="texto1">
+    <h2 style="font-size: 30px" class="Parrafo1" id="sobre-mi">
+      Sobre mi
+    </h2>
+    <p style="font-size: 20px; font-weight: bold;text-align: center;" class="parrafo1 "> 
+      👨‍🎓
+      <strong>
+      Hola, mi nombre es Felipe Jose Balanta Carmona, tengo 16 años y soy estudiante de la Institución Educativa Borrero Ayerbe, actualmente estoy cursando el grado 11.
+        <br>
+      Me apasiona la programación, especialmente el desarrollo web, y disfruto aprender nuevas tecnologías.
+        <br>
+      Soy una persona responsable y creativa, con interés en seguir creciendo académica y personalmente.
+        <br>
+      Mi objetivo es convertirme en un desarrollador profesional y contribuir con ideas innovadoras que tengan un impacto positivo.
+      </strong>
+    </p>
+    <br>
+    <h2 style="font-size: 30px" id="estudios">
+      📚Mis estudios📚
+    </h2>
+    <p style="font-size: 22px; font-weight: bold;" class="parrafo2">
+      <strong>
+      Primaria: Institucion Educativa Pedro Antonio Molina- Estado: Terminado.
+        <br>
+      Bachillerato: Institucion Educativa Borrero Ayerbe- Estado: Cursando 11° grado.
+        <br>
+      Sena: Tecnico en Agropecuaria- Estado: Cursando.
+      </strong>
+    </p>
+    <br>
+    <h2 style="font-size: 30px" id="experiencia">
+      Experiencia laboral
+    </h2>
+    <p style="font-size: 22px; font-weight: bold;" class="parrafo3">
+      <strong>
+        Aunque actualmente me encuentro en proceso de formación académica, he adquirido experiencia práctica a través de proyectos personales, trabajos en equipo y actividades escolares relacionadas con la tecnología. He desarrollado habilidades en el manejo de herramientas informáticas, resolución de problemas y programación básica, lo cual me ha permitido fortalecer mi capacidad de análisis y adaptación.
+
+        Mi interés en el área de la ingeniería de sistemas me ha motivado a participar en proyectos donde aplico conceptos de diseño web, bases de datos y lógica de programación. Estas experiencias me han dado una visión más clara de los retos que enfrentan las organizaciones en un mundo digital y me impulsan a prepararme continuamente para aportar soluciones innovadoras en el futuro.
+      </strong>
+    </p>
+ 
+        <h3 style="font-size: 30px"  id="intereses">Mis intereses</h3>
+        <ul style="font-size: 25px" class="parrafo4"><strong>
+          <li>💻 Programación</li>
+          <li>🌍 Desarrollo web</li>
+          <li>🎮 Videojuegos</li>
+          <li>🎵 Música</li>
+          <li>📚 Lectura</li>
+          <li>🏃 Deporte</li>
+          <li>🌭 Comer</li>
+        </ul>
+        </strong>
+        <h3 style="font-size: 30px" id="habilidades">Mis habilidades</h3>
+        <ul style="font-size: 25px" class="parrafo5"><strong>
+          <li>Inteligencia emocional</li>
+          <li>Trabajo en equipo</li>
+          <li>Resistencia y Fuerza fisica</li>
+          <li>Resolucion de problemas</li>
+          <li>Creatividad</li>
+          <li>Responsabilidad</li>
+          </ul>
+          </strong>
+          <h3 style="font-size: 30px" id="objetivos">Mis objetivos</h3>
+          <ul style="font-size: 25px" class="parrafo6"><strong>
+            <li>Terminar el bachillerato</li>
+            <li>Terminar el tecnico en agropecuaria</li>
+            <li>Estudiar una carrera</li>
+            <li>Tener un empleo</li>
+            <li>Tener una familia</li>
+          </ul>
+    </p>
+      </div>
+ </section>
+
+      <aside>
+       <h2 style="font-size: 22px; color: white; text-align: center; margin-bottom: 15px;">📋 ÍNDICE</h2>
+        <div style="display: flex; flex-direction: column; gap: 8px;">
+          <a href="#sobre-mi" style="background-color: #1E3A8A; color: white; padding: 12px 15px; text-decoration: none; border-radius: 10px; text-align: left; font-size: 14px; border: none; cursor: pointer; display: block;">📖 Sobre mi</a>
+          <a href="#estudios" style="background-color: #1E3A8A; color: white; padding: 12px 15px; text-decoration: none; border-radius: 10px; text-align: left; font-size: 14px; border: none; cursor: pointer; display: block;">📚 Mis estudios</a>
+          <a href="#experiencia" style="background-color: #1E3A8A; color: white; padding: 12px 15px; text-decoration: none; border-radius: 10px; text-align: left; font-size: 14px; border: none; cursor: pointer; display: block;">💼 Experiencia laboral</a>
+          <a href="#intereses" style="background-color: #1E3A8A; color: white; padding: 12px 15px; text-decoration: none; border-radius: 10px; text-align: left; font-size: 14px; border: none; cursor: pointer; display: block;">🎯 Mis intereses</a>
+          <a href="#habilidades" style="background-color: #1E3A8A; color: white; padding: 12px 15px; text-decoration: none; border-radius: 10px; text-align: left; font-size: 14px; border: none; cursor: pointer; display: block;">💪 Mis habilidades</a>
+          <a href="#objetivos" style="background-color: #1E3A8A; color: white; padding: 12px 15px; text-decoration: none; border-radius: 10px; text-align: left; font-size: 14px; border: none; cursor: pointer; display: block;">🎯 Mis objetivos</a>
+          <a href="#video" style="background-color: #1E3A8A; color: white; padding: 12px 15px; text-decoration: none; border-radius: 10px; text-align: left; font-size: 14px; border: none; cursor: pointer; display: block;">🎥 Video</a>
+        </div>
+   </aside>
+  
+    <section id="video" style="background-color: black;">
+      <h2 style="color: white;">Ingenieria de sistemas</h2>
+      <iframe width="560" height="315" 
+              src="https://youtu.be/Uk0G8c3ImA4?si=QQuHsry01ali7sKA" 
+              title="YouTube video player" 
+              frameborder="0" 
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+              allowfullscreen
+        >
+      </iframe>
+    </section>
+
+  <button id="scrollToTopBtn" onclick="scrollToTop()" title="Volver arriba">↑</button>
+
+  <footer>
+     <p style="color: white; text-align: center; font-size: 14px; margin: 0; padding: 10px; background-color: #111827;">
+       © 2025 - Todos los derechos reservados | Diseñado por <strong>Felipe Balanta</strong>
+     </p>
+         
+
+       <a href="contacto.html" style="color:; font-size: 20px; text-decoration: none;"><strong>➭ Donde contactarme 📱</strong> </a>
+     </h3>
+  </footer>
+
+<script>
+    
+    window.onscroll = function() {
+      const scrollToTopBtn = document.getElementById("scrollToTopBtn");
+      if (document.body.scrollTop > 200 || document.documentElement.scrollTop > 200) {
+        scrollToTopBtn.classList.add("show");
+      } else {
+        scrollToTopBtn.classList.remove("show");
+      }
+    };
+
+    function scrollToTop() {
+      document.body.scrollTop = 0;
+      document.documentElement.scrollTop = 0;
+    }
+  </script>
+</body>
+
+</html>
